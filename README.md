@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# SMSGATEPUSH
 
-# Run and deploy your AI Studio app
+> SMSGATEPUSH
 
-This contains everything you need to run your app locally.
+**[Live demo](https://smsgatepush.pages.dev)**: runs in the browser, nothing to install.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1vd3tSZx-asSZC5AvM6aD5JOyZ4gbhu6T
+## What it is
+SMSGATEPUSH
 
-## Run Locally
+## Try it
+Open https://smsgatepush.pages.dev. No signup needed.
 
-**Prerequisites:**  Node.js
+## Run it locally
+```bash
+git clone https://github.com/dados924/SMSGATEPUSH.git
+cd SMSGATEPUSH
+python3 -m http.server 8080   # then open http://localhost:8080
+```
 
+## Notes
+- Static front end, deployed on Cloudflare Pages.
+- Built by [@dados924](https://github.com/dados924) / [@mohrecreative](https://x.com/mohrecreative).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Star it if it's useful.
