@@ -22,3 +22,7 @@ python3 -m http.server 8080   # then open http://localhost:8080
 - Built by [@dados924](https://github.com/dados924) / [@mohrecreative](https://x.com/mohrecreative).
 
 Star it if it's useful.
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
